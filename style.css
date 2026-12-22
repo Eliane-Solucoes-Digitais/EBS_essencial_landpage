@@ -61,16 +61,17 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  width: 90px;
+  width: 70px;
   flex-shrink: 0;
 }
 
 .brand-logo {
   display: block;
-  width: 90px;
-  height: 65px;
+  width: 70px !important;
+  height: 55px !important;
+  max-width: 70px !important;
+  max-height: 55px !important;
   object-fit: contain;
-  object-position: center;
 }
 
 .brand-symbol {
@@ -672,17 +673,4 @@ h1, h2 {
   .mockup-card {
     padding: 10px;
   }
-}
-
-
-/* CORREÇÃO DEFINITIVA DO LOGÓTIPO */
-header.header .header-content a.brand img.brand-logo {
-  width: 90px !important;
-  max-width: 90px !important;
-  min-width: 90px !important;
-  height: 65px !important;
-  max-height: 65px !important;
-  object-fit: contain !important;
-  display: block !important;
-  flex: 0 0 90px !important;
 }
