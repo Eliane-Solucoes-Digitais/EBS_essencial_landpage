@@ -673,3 +673,16 @@ h1, h2 {
     padding: 10px;
   }
 }
+
+
+/* CORREÇÃO DEFINITIVA DO LOGÓTIPO */
+header.header .header-content a.brand img.brand-logo {
+  width: 90px !important;
+  max-width: 90px !important;
+  min-width: 90px !important;
+  height: 65px !important;
+  max-height: 65px !important;
+  object-fit: contain !important;
+  display: block !important;
+  flex: 0 0 90px !important;
+}
