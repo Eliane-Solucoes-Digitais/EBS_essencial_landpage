@@ -61,16 +61,16 @@ a {
 .brand {
   display: flex;
   align-items: center;
-  width: 70px;
+  width: 115px;
   flex-shrink: 0;
 }
 
 .brand-logo {
   display: block;
-  width: 70px !important;
-  height: 55px !important;
-  max-width: 70px !important;
-  max-height: 55px !important;
+  width: 115px !important;
+  height: 85px !important;
+  max-width: 115px !important;
+  max-height: 85px !important;
   object-fit: contain;
 }
 
