@@ -685,3 +685,46 @@ h1, h2 {
     padding: 10px;
   }
 }
+
+
+
+/* DEMONSTRAÇÃO EM VÍDEO */
+
+.demo-video {
+  background: var(--cream);
+  text-align: center;
+}
+
+.demo-video h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(35px, 4vw, 48px);
+  line-height: 1.16;
+  margin-bottom: 18px;
+}
+
+.demo-video h2 span {
+  color: var(--gold);
+}
+
+.demo-video p {
+  color: var(--text);
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.video-frame {
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #101827;
+  box-shadow: 0 22px 55px rgba(23, 38, 61, .16);
+}
+
+.video-frame video {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  background: #101827;
+}
+
